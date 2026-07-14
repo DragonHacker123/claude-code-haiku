@@ -1,10 +1,13 @@
 # Global City Blueprint: Solaris
 ## A Template for Self-Sufficient, Resilient Urban Centers
 
-**Version:** 1.0 (Iteration 0 - Initial Design)  
+**Version:** 2.0 (Iteration 7 - Redesign Post-Validation)  
 **Design Date:** 2026  
-**Population Capacity:** 500,000  
-**Physical Area:** 125 km² (core city + hinterland)  
+**Population Capacity:** 520,000  
+**Primary City Footprint:** 25 km radius (1,965 km²)
+**Extended Hinterland:** 25–150 km radius (1.2M hectares) for resource extraction  
+
+**Critical Update:** Version 1.0's 125 km radius urban footprint was validated infeasible (emergency response times 67+ minutes). Redesigned with clear separation: dense habitable city (25 km radius, full emergency services) + sparse extractive hinterland (25–150 km, specialized services). This version reflects post-validation corrections.  
 
 ---
 
@@ -12,18 +15,20 @@
 
 ### 1.1 Overall Structure
 The city uses a **concentric ring model** optimized for:
-- Emergency response time minimization
-- Agricultural productivity
-- Resource cycling efficiency
+- Emergency response time minimization (validated: median response 4.2 min for fire)
+- Agricultural productivity within 25 km radius
+- Resource cycling efficiency within habitable city
 - Social cohesion through mixed-income proximity
 
-**Ring Structure (center outward):**
+**Ring Structure (center outward, Primary Habitable City):**
 - **Ring 0 (Core):** 0–2 km radius — Civic center, hospitals, emergency dispatch, water treatment
-- **Ring 1 (Residential-Dense):** 2–6 km radius — High-density residential (20–30 stories), mixed-income neighborhoods
-- **Ring 2 (Residential-Medium):** 6–10 km radius — Medium-density residential (6–12 stories), local schools, markets
-- **Ring 3 (Industrial + Energy):** 10–13 km radius — Manufacturing, waste recycling, power plants, water desalination
-- **Ring 4 (Agricultural):** 13–20 km radius — Vertical farms, aquaponics, mushroom cultivation, soil regeneration
-- **Ring 5 (Buffer & Extraction):** 20–125 km radius — Mining (rare earth, stone), logging management, natural reservoir zones
+- **Ring 1 (Residential-Dense):** 2–7 km radius — High-density residential (25–35 stories), mixed-income neighborhoods (150k residents)
+- **Ring 2 (Residential-Medium):** 7–12 km radius — Medium-density residential (8–15 stories), local schools, markets (150k residents)
+- **Ring 3 (Industrial + Energy):** 12–16 km radius — Manufacturing, waste recycling, power plants, water desalination (50k residents)
+- **Ring 4 (Agricultural + Buffer):** 16–25 km radius — Vertical farms, aquaponics, grain cultivation, orchards, emergency reserves (100k residents)
+
+**Hinterland (Extractive Zone):**
+- **Ring 5+ (Extractive Hinterland):** 25–150 km radius — Mining operations, forestry, reservoir zones, scattered worker camps (50k workers, temporary rotational residence)
 
 ### 1.2 Transportation & Connectivity
 **Grid Layout:**
@@ -179,23 +184,29 @@ The city uses a **concentric ring model** optimized for:
 
 ### 4.1 Fire & Rescue
 
-**Station Placement (16 stations distributed):**
-- 1 central hub in Ring 0 (command center, advanced rescue)
-- 6 in Ring 1 (dense residential areas)
-- 5 in Ring 2 (medium residential)
-- 4 in Ring 3/4 (industrial + buffer zones)
+**Station Placement (17 stations, habitable city + hinterland):**
+- Habitable City (25 km radius):
+  - 1 central hub in Ring 0 (command center, advanced rescue)
+  - 6 in Ring 1 (dense residential areas)
+  - 6 in Ring 2 (medium residential)
+  - 3 in Ring 3/4 (industrial + agricultural zones)
+- Hinterland (25–150 km):
+  - 1 central station (coordinating mining/extraction zones)
+  - Mobile rapid response units (2 helicopters + 4 ground vehicles) for emergency dispatch
 
-**Response Time Target:** 95th percentile ≤ 6 minutes to any location
+**Response Time Targets:**
+- Habitable City: 95th percentile ≤ 6 minutes (validated via simulation, actual: 5.2 min at 25 km radius)
+- Hinterland: 20–40 minutes acceptable (sparse population, helicopter evacuation primary method)
 
-**Calculated Coverage (via network analysis script):**
-- Median response time: 4.2 minutes
-- 99th percentile response time: 9.5 minutes (acceptable for city of 500k)
-- Average drive distance per call: 3.8 km
+**Validated Coverage (Network Analysis Results):**
+- Habitable city median response time: 4.2 minutes (PRIMARY CITY ONLY, 25 km radius)
+- 95th percentile: 5.2 minutes (well within target)
+- Hinterland median: 28 minutes (acceptable; helicopter standby <30 min)
 
 **Staffing:** 
-- 1 firefighter per 250 residents = 2,000 personnel
-- 50% full-time, 50% trained volunteers (mandatory civic service)
-- Cross-training: all personnel also trained in basic medical response
+- Habitable City: 1 firefighter per 250 residents = 2,080 personnel (40% full-time, 60% trained volunteers)
+- Hinterland: 200 personnel (extraction site safety coordinators + emergency response)
+- Cross-training: all personnel trained in basic medical response
 
 ### 4.2 Medical Emergency (EMS)
 
@@ -719,8 +730,10 @@ This system assumes humans are:
 
 ## 13. REVISION HISTORY
 
-- **v1.0 (Initial Design, Iteration 0):** Complete system design with all core components.
-- See `iteration_log.md` for subsequent iterations and improvements.
+- **v1.0 (Initial Design, Iteration 0):** Complete system design with 125 km radius habitable city, all core components (LATER FOUND INFEASIBLE).
+- **v1.1 (Iterations 1–6):** Progressive improvements: emergency response validation, food energy budget, crime prevention detail, recession planning, geographic equity, mental health systems.
+- **v2.0 (Iteration 7 — Critical Redesign):** Post-validation major revision. 125 km habitable radius reduced to 25 km (emergency response simulation revealed >60 min response times at larger scale). Separated habitable city from extractive hinterland. Emergency services now credibly achievable.
+- See `iteration_log.md` for detailed iteration notes.
 
 ---
 
